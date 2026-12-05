@@ -1,11 +1,11 @@
 {
-  "lastRun": "2026-12-04T02:57:24.987Z",
-  "lastSuccess": "2026-12-04T02:57:24.987Z",
-  "lastRunDate": "2026-12-04",
+  "lastRun": "2026-12-05T10:22:26.123Z",
+  "lastSuccess": "2026-12-05T10:22:26.123Z",
+  "lastRunDate": "2026-12-05",
   "predictionsGenerated": 0,
   "fixturesFound": 0,
   "leaguesCovered": 0,
   "lookaheadDays": 3,
-  "elapsedSeconds": "25.6",
+  "elapsedSeconds": "22.0",
   "errors": []
 }
